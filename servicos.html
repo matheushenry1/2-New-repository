@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Serviços | Gás Network Engenharia</title><meta name="description" content="Veja os serviços da Gás Network Engenharia: instalações, reparos, laudos, ART, vistorias, testes, conversões, manutenção e soluções sem quebra."/><meta name="theme-color" content="#0B1F4D"/><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><style>
+
+:root {
+  --bg: #07152f;
+  --bg-soft: #0d2248;
+  --surface: #ffffff;
+  --surface-2: #f5f8ff;
+  --text: #13213e;
+  --muted: #5b6782;
+  --line: #dbe5f5;
+  --primary: #1652c0;
+  --primary-strong: #0b2f78;
+  --accent: #ffb100;
+  --success: #10b981;
+  --shadow: 0 18px 60px rgba(8, 22, 56, 0.14);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --container: 1180px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 38%, #f7faff 100%);
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { width: min(100% - 32px, var(--container)); margin: 0 auto; }
+.section { padding: 88px 0; }
+.section-sm { padding: 56px 0; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px;
+  background: rgba(22,82,192,.08); color: var(--primary); font-weight: 700; font-size: .85rem; letter-spacing: .03em;
+}
+.eyebrow.dark { background: rgba(255,255,255,.12); color: #fff; }
+.h1, h1 { font-size: clamp(2.3rem, 4vw, 4.4rem); line-height: 1.08; margin: 16px 0 18px; font-weight: 800; letter-spacing: -.03em; }
+.h2, h2 { font-size: clamp(1.7rem, 3vw, 2.7rem); line-height: 1.14; margin: 0 0 14px; font-weight: 800; letter-spacing: -.02em; }
+.h3, h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); margin: 0 0 10px; font-weight: 800; }
+p.lead, .lead { font-size: 1.12rem; color: var(--muted); max-width: 72ch; }
+p { margin: 0 0 16px; }
+.small { font-size: .95rem; color: var(--muted); }
+.topbar {
+  background: linear-gradient(90deg, #07152f 0%, #0e2758 100%);
+  color: #ecf3ff; font-size: .95rem;
+}
+.topbar .container {
+  display: flex; justify-content: space-between; gap: 18px; padding: 10px 0; flex-wrap: wrap;
+}
+.topbar a { color: #fff; opacity: .95; }
+.topbar .meta { display: flex; gap: 18px; flex-wrap: wrap; }
+.header {
+  position: sticky; top: 0; z-index: 50; backdrop-filter: blur(12px);
+  background: rgba(255,255,255,.82); border-bottom: 1px solid rgba(219,229,245,.8);
+}
+.nav {
+  display: flex; align-items: center; justify-content: space-between; min-height: 84px; gap: 20px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.logo-mark {
+  width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--primary-strong), var(--primary)); color: #fff;
+  font-weight: 900; font-size: 1.3rem; box-shadow: 0 12px 30px rgba(22,82,192,.22);
+}
+.brand strong { display: block; font-size: 1.05rem; }
+.brand span { color: var(--muted); font-size: .93rem; }
+.nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.nav-links a {
+  padding: 12px 14px; border-radius: 12px; color: var(--text); font-weight: 600;
+}
+.nav-links a:hover, .nav-links a.active { background: #edf4ff; color: var(--primary); }
+.actions { display: flex; gap: 12px; align-items: center; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 14px 20px; border-radius: 14px; border: 1px solid transparent; font-weight: 800; transition: .2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-strong)); color: #fff; box-shadow: 0 14px 30px rgba(22,82,192,.24); }
+.btn-secondary { background: #fff; color: var(--primary); border-color: #cfe0ff; }
+.btn-success { background: linear-gradient(135deg, #10b981, #059669); color: #fff; box-shadow: 0 14px 30px rgba(16,185,129,.2); }
+.hero {
+  position: relative; overflow: hidden;
+  background: radial-gradient(circle at top right, rgba(255,177,0,.14), transparent 26%), linear-gradient(135deg, #07152f 0%, #0d2248 44%, #15397a 100%);
+  color: #fff;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0)); pointer-events: none;
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; padding: 78px 0 84px; }
+.hero p { color: rgba(236,243,255,.84); }
+.hero-card {
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl); padding: 18px; box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+.hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 28px; }
+.stat {
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 18px; padding: 18px;
+}
+.stat strong { display: block; font-size: 1.5rem; color: #fff; }
+.stat span { color: rgba(236,243,255,.8); font-size: .92rem; }
+.trust-row {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 26px;
+}
+.trust-pill {
+  padding: 16px 18px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.grid { display: grid; gap: 22px; }
+.grid-2 { grid-template-columns: repeat(2,1fr); }
+.grid-3 { grid-template-columns: repeat(3,1fr); }
+.grid-4 { grid-template-columns: repeat(4,1fr); }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow);
+}
+.card.soft { background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%); }
+.card.dark {
+  background: linear-gradient(180deg, #0c1f48 0%, #0a1837 100%); color: #fff; border-color: rgba(255,255,255,.12);
+}
+.card.dark p, .card.dark .small { color: rgba(236,243,255,.78); }
+.icon {
+  width: 52px; height: 52px; display: grid; place-items: center; border-radius: 16px; margin-bottom: 16px;
+  background: linear-gradient(135deg, rgba(22,82,192,.12), rgba(255,177,0,.18)); color: var(--primary-strong); font-size: 1.4rem; font-weight: 900;
+}
+.service-card { display: flex; flex-direction: column; min-height: 100%; }
+.service-card .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+.tag {
+  display: inline-flex; align-items: center; padding: 7px 12px; border-radius: 999px; font-size: .82rem; font-weight: 700;
+  background: #eef4ff; color: var(--primary);
+}
+.service-card .cta-link { margin-top: auto; color: var(--primary); font-weight: 800; }
+.band {
+  background: linear-gradient(135deg, #ffffff 0%, #eef4ff 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.checklist { padding: 0; margin: 18px 0 0; list-style: none; }
+.checklist li { position: relative; padding-left: 30px; margin-bottom: 12px; color: var(--muted); }
+.checklist li::before {
+  content: "✓"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%;
+  background: rgba(16,185,129,.12); color: var(--success); display: grid; place-items: center; font-weight: 900; font-size: .8rem;
+}
+.split { display: grid; grid-template-columns: .95fr 1.05fr; gap: 34px; align-items: center; }
+.metrics { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; }
+.metric { padding: 22px; border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: var(--shadow); }
+.metric strong { display: block; font-size: 2rem; color: var(--primary-strong); }
+.cta-banner {
+  background: linear-gradient(135deg, #0b1f4d 0%, #12316f 60%, #173d8f 100%); color: #fff; border-radius: 32px; padding: 36px;
+  border: 1px solid rgba(255,255,255,.12); box-shadow: 0 26px 60px rgba(8,22,56,.25);
+}
+.cta-banner p { color: rgba(236,243,255,.82); }
+.faq-item { padding: 20px 22px; border-radius: 18px; border: 1px solid var(--line); background: #fff; box-shadow: var(--shadow); }
+.contact-list { display: grid; gap: 14px; }
+.contact-item { padding: 18px 20px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.footer {
+  background: linear-gradient(135deg, #08152f 0%, #0c1f48 100%); color: rgba(236,243,255,.85); margin-top: 70px;
+}
+.footer a { color: #fff; opacity: .95; }
+.footer-top { display: grid; grid-template-columns: 1.2fr .7fr .7fr .8fr; gap: 28px; padding: 70px 0 34px; }
+.footer-bottom { padding: 20px 0 34px; border-top: 1px solid rgba(255,255,255,.1); color: rgba(236,243,255,.66); font-size: .92rem; }
+.kicker { font-size: .86rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 800; }
+.breadcrumb { padding: 22px 0 0; font-size: .92rem; color: var(--muted); }
+.breadcrumb a { color: var(--primary); font-weight: 700; }
+.page-hero { background: linear-gradient(180deg, #f6f9ff, #ffffff); padding: 34px 0 10px; }
+.page-header { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; }
+.service-layout { display: grid; grid-template-columns: 1fr 340px; gap: 28px; align-items: start; }
+.sidebar-sticky { position: sticky; top: 112px; }
+.sidebar-box {
+  background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 24px; box-shadow: var(--shadow); margin-bottom: 18px;
+}
+.link-list { display: grid; gap: 10px; }
+.link-list a { padding: 10px 12px; border-radius: 12px; font-weight: 700; color: var(--primary-strong); background: #f5f8ff; }
+.service-sections { display: grid; gap: 22px; }
+.service-highlight {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 18px;
+}
+.service-highlight .mini {
+  padding: 18px; border-radius: 18px; background: linear-gradient(180deg, #fff 0%, #f8fbff 100%); border: 1px solid var(--line);
+}
+.notice {
+  padding: 16px 18px; border-left: 4px solid var(--accent); background: #fff9eb; color: #6b4c00; border-radius: 12px;
+}
+.floating-whatsapp {
+  position: fixed; right: 18px; bottom: 18px; z-index: 60;
+}
+.floating-whatsapp a {
+  display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #10b981, #059669); color: white;
+  padding: 16px 18px; border-radius: 999px; box-shadow: 0 18px 40px rgba(16,185,129,.28); font-weight: 800;
+}
+.form-shell {
+  padding: 28px; border-radius: 24px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.form-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
+.form-grid .full { grid-column: 1 / -1; }
+.field label { display: block; margin-bottom: 8px; font-weight: 700; }
+.field input, .field textarea, .field select {
+  width: 100%; border: 1px solid #d4deef; border-radius: 14px; padding: 14px 16px; font: inherit; background: #fbfdff;
+}
+.map-box { min-height: 100%; }
+.legal-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+.legal-grid .item { padding: 18px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+@media (max-width: 1080px) {
+  .hero-grid, .split, .service-layout, .footer-top, .page-header { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: repeat(2,1fr); }
+  .grid-3 { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 760px) {
+  .nav { min-height: 78px; }
+  .nav, .actions { flex-wrap: wrap; }
+  .nav-links { width: 100%; overflow-x: auto; padding-bottom: 6px; }
+  .hero-grid { padding: 56px 0 64px; }
+  .hero-stats, .trust-row, .grid-2, .grid-3, .grid-4, .metrics, .service-highlight, .legal-grid, .form-grid { grid-template-columns: 1fr; }
+  .section { padding: 72px 0; }
+  .floating-whatsapp { left: 16px; right: 16px; bottom: 16px; }
+  .floating-whatsapp a { justify-content: center; width: 100%; }
+}
+
+</style><link rel="canonical" href="https://www.gasnetwork.org/servicos.html"/><meta property="og:type" content="website"/><meta property="og:title" content="Serviços | Gás Network Engenharia"/><meta property="og:description" content="Veja os serviços da Gás Network Engenharia: instalações, reparos, laudos, ART, vistorias, testes, conversões, manutenção e soluções sem quebra."/><meta property="og:url" content="https://www.gasnetwork.org/servicos.html"/><meta property="og:image" content="https://www.gasnetwork.org/hero-gas-network.svg"/><script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Gás Network Engenharia",
+      "legalName": "Gás Network Serviços e Instalações Ltda",
+      "description": "Empresa de engenharia especializada em sistemas de gás GN e GLP, laudos, ART, testes, regularização e manutenção.",
+      "telephone": "(11) 98542-4462",
+      "email": "contato@gasnetwork.com.br",
+      "url": "https://www.gasnetwork.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Ascânio, 263, Chácara Mafalda",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "03373-080",
+        "addressCountry": "BR"
+      },
+      "areaServed": ["São Paulo", "Grande São Paulo", "Interior de São Paulo", "Litoral de São Paulo"],
+      "sameAs": []
+    }</script></head><body><div class="topbar"><div class="container"><div class="meta"><span>Empresa de engenharia especializada em gás GN e GLP</span><span>São Paulo, Grande SP, interior e litoral</span></div><div class="meta"><a href="mailto:contato@gasnetwork.com.br">contato@gasnetwork.com.br</a><a href="https://wa.me/5511985424462" target="_blank" rel="noopener">WhatsApp: (11) 98542-4462</a></div></div></div>
+<header class="header"><div class="container nav"><a class="brand" href="index.html"><div class="logo-mark">GN</div><div><strong>Gás Network Engenharia</strong><span>Desenvolvendo Soluções</span></div></a><nav class="nav-links"><a data-nav href="index.html" class="">Início</a><a data-nav href="sobre.html" class="">Empresa</a><a data-nav href="servicos.html" class="active">Serviços</a><a data-nav href="contato.html" class="">Contato</a></nav><div class="actions"><a class="btn btn-secondary" href="servicos.html">Ver serviços</a><a class="btn btn-success" href="https://wa.me/5511985424462?text=Olá,%20quero%20solicitar%20um%20orçamento%20para%20serviços%20de%20gás." target="_blank" rel="noopener">Solicitar orçamento</a></div></div></header>
+<section class="page-hero"><div class="container breadcrumb"><a href="index.html">Início</a> / Serviços</div><div class="container page-header"><div><span class="eyebrow">Portfólio completo</span><h1>Serviços de engenharia e instalações em sistemas de gás</h1><p class="lead">Cada serviço possui página própria, com link interno individual e chamada para orçamento. Isso melhora navegação, cobertura orgânica e organização comercial do site.</p></div><div><a class="btn btn-success" href="https://wa.me/5511985424462?text=Olá,%20quero%20orçamento%20de%20serviço%20de%20gás." target="_blank" rel="noopener">Pedir orçamento</a></div></div></section>
+<section class="section"><div class="container"><div class="grid grid-3"><article class="card service-card"><div class="icon">01</div><h3>Aplicação de resina em tubulação de gás (sem quebra)</h3><p>Recuperação interna de tubulações com mínima intervenção civil.</p><div class="tags"><span class="tag">RESINA</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="aplicacao-de-resina-em-tubulacao-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">02</div><h3>Teste de estanqueidade (individual e coletivo)</h3><p>Ensaios para verificar vazamentos e conformidade da rede de gás.</p><div class="tags"><span class="tag">TESTE</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="teste-de-estanqueidade.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">03</div><h3>Emissão de laudo técnico de gás</h3><p>Laudos técnicos para regularização, vistoria e segurança operacional.</p><div class="tags"><span class="tag">LAUDO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="laudo-tecnico-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">04</div><h3>Emissão de ART (Anotação de Responsabilidade Técnica)</h3><p>Responsabilidade técnica formal para serviços e adequações em gás.</p><div class="tags"><span class="tag">ART</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="emissao-de-art.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">05</div><h3>Reparo em tubulação de gás</h3><p>Correções seguras em redes de GN e GLP com foco em conformidade.</p><div class="tags"><span class="tag">REPARO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="reparo-em-tubulacao-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">06</div><h3>Instalação de rede de gás GN (Comgás)</h3><p>Implantação de redes de gás natural para residências, comércios e indústrias.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-rede-gn.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">07</div><h3>Instalação de rede de gás GLP</h3><p>Projetos e instalações de rede GLP com segurança e desempenho.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-rede-glp.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">08</div><h3>Instalação de tubulação de gás em cobre</h3><p>Montagem de redes em cobre conforme normas técnicas.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-tubulacao-cobre.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">09</div><h3>Instalação de tubulação de gás PEX 20mm</h3><p>Execução de redes PEX 20 mm para aplicações específicas.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-tubulacao-pex-20.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">10</div><h3>Instalação de tubulação de gás PEX 32mm</h3><p>Instalação de redes PEX 32 mm com dimensionamento técnico.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-tubulacao-pex-32.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">11</div><h3>Instalação de tubulação galvanizada</h3><p>Soluções em redes galvanizadas para sistemas de gás.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-tubulacao-galvanizada.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">12</div><h3>Instalação de prumadas de gás</h3><p>Execução e adequação de prumadas em edifícios e condomínios.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-prumadas-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">13</div><h3>Instalação de centrais de GLP</h3><p>Implantação de centrais com foco em segurança, ventilação e normas.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-centrais-glp.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">14</div><h3>Instalação de abrigo de gás</h3><p>Estruturação de abrigos técnicos para botijões e conjuntos.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-abrigo-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">15</div><h3>Instalação de reguladores de pressão</h3><p>Configuração de reguladores para estabilidade e segurança operacional.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-reguladores-de-pressao.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">16</div><h3>Instalação de medidores de gás</h3><p>Instalação e adequação de medição individual e coletiva.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-medidores-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">17</div><h3>Interligação de rede de gás</h3><p>Integração segura entre trechos e pontos de consumo.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="interligacao-de-rede-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">18</div><h3>Adequação de ponto de gás</h3><p>Reposicionamento e ajuste de pontos para novas demandas.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="adequacao-de-ponto-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">19</div><h3>Instalação de válvula de bloqueio automático</h3><p>Proteção adicional com dispositivos de interrupção automática.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-valvula-bloqueio-automatico.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">20</div><h3>Instalação de registros de gás</h3><p>Substituição e instalação de registros conforme aplicação.</p><div class="tags"><span class="tag">INSTALACAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-registros-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">21</div><h3>Instalação de fogão</h3><p>Ligação segura de fogões em GN ou GLP.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-fogao.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">22</div><h3>Instalação de cooktop</h3><p>Instalação técnica de cooktops com testes finais.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-cooktop.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">23</div><h3>Instalação de forno a gás</h3><p>Montagem e liberação de fornos com segurança.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-forno-a-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">24</div><h3>Instalação de aquecedor a gás</h3><p>Instalação de aquecedores com avaliação de exaustão e norma.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-aquecedor-a-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">25</div><h3>Instalação de secadora a gás</h3><p>Ligação técnica para secadoras a gás residenciais e comerciais.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-secadora-a-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">26</div><h3>Instalação de churrasqueira a gás</h3><p>Alimentação e ajuste para equipamentos gourmet a gás.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-churrasqueira-a-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">27</div><h3>Instalação de equipamentos industriais a gás</h3><p>Integração de equipamentos industriais com segurança operacional.</p><div class="tags"><span class="tag">EQUIPAMENTO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="instalacao-de-equipamentos-industriais-a-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">28</div><h3>Conversão de fogão GLP para GN</h3><p>Adaptação técnica para uso em gás natural.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="conversao-fogao-glp-para-gn.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">29</div><h3>Conversão de fogão GN para GLP</h3><p>Conversão segura para utilização em GLP.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="conversao-fogao-gn-para-glp.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">30</div><h3>Conversão de aquecedores</h3><p>Adequação de aquecedores ao tipo correto de combustível.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="conversao-de-aquecedores.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">31</div><h3>Conversão de equipamentos industriais</h3><p>Conversão técnica de equipamentos conforme demanda operacional.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="conversao-de-equipamentos-industriais.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">32</div><h3>Regulagem de queimadores</h3><p>Ajuste de chama, consumo e eficiência de combustão.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="regulagem-de-queimadores.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">33</div><h3>Ajuste de pressão de gás</h3><p>Equalização de pressão para funcionamento estável do sistema.</p><div class="tags"><span class="tag">CONVERSAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="ajuste-de-pressao-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">34</div><h3>Teste de vazamento com manômetro</h3><p>Testes pressurizados para identificar queda de pressão.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="teste-de-vazamento-com-manometro.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">35</div><h3>Detecção de vazamento com equipamento eletrônico</h3><p>Localização precisa de vazamentos com tecnologia específica.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="deteccao-de-vazamento-eletronica.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">36</div><h3>Inspeção técnica de rede de gás</h3><p>Avaliação completa da rede sob critérios técnicos e normativos.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="inspecao-tecnica-de-rede-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">37</div><h3>Vistoria para liberação Comgás</h3><p>Preparação e vistoria para processos de liberação.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="vistoria-para-liberacao-comgas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">38</div><h3>Vistoria em condomínios</h3><p>Atendimento a síndicos, administradoras e condomínios.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="vistoria-em-condominios.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">39</div><h3>Inspeção preventiva periódica</h3><p>Rotinas de prevenção para reduzir falhas e riscos.</p><div class="tags"><span class="tag">INSPECAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="inspecao-preventiva-periodica.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">40</div><h3>Manutenção preventiva em sistema de gás</h3><p>Planos de manutenção para preservar segurança e desempenho.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="manutencao-preventiva-sistema-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">41</div><h3>Manutenção corretiva em rede de gás</h3><p>Correções rápidas e técnicas em redes com falhas.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="manutencao-corretiva-rede-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">42</div><h3>Substituição de tubulação antiga</h3><p>Troca de trechos degradados ou fora de norma.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="substituicao-de-tubulacao-antiga.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">43</div><h3>Correção de vazamentos ocultos</h3><p>Solução de pontos não aparentes com diagnóstico técnico.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="correcao-de-vazamentos-ocultos.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">44</div><h3>Retirada de água da tubulação de gás</h3><p>Desobstrução e recuperação de linhas contaminadas por umidade.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="retirada-de-agua-da-tubulacao.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">45</div><h3>Adequação de instalações fora de norma</h3><p>Regularização técnica conforme exigências aplicáveis.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="adequacao-instalacoes-fora-de-norma.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">46</div><h3>Reconfiguração de rede de gás existente</h3><p>Redesenho e ajuste de rede conforme novas necessidades.</p><div class="tags"><span class="tag">MANUTENCAO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="reconfiguracao-de-rede-de-gas.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">47</div><h3>Limpeza interna de tubulação de gás</h3><p>Procedimentos para limpeza e recuperação de desempenho.</p><div class="tags"><span class="tag">AVANCADO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="limpeza-interna-de-tubulacao.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">48</div><h3>Pressurização de rede para testes</h3><p>Ensaios controlados para verificação técnica da rede.</p><div class="tags"><span class="tag">AVANCADO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="pressurizacao-de-rede-para-testes.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">49</div><h3>Vedação técnica de conexões</h3><p>Tratamento e vedação em pontos críticos da instalação.</p><div class="tags"><span class="tag">AVANCADO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="vedacao-tecnica-de-conexoes.html">Abrir página do serviço →</a></article><article class="card service-card"><div class="icon">50</div><h3>Recuperação de tubulação sem quebra</h3><p>Soluções de engenharia com mínima intervenção civil.</p><div class="tags"><span class="tag">AVANCADO</span><span class="tag">São Paulo e região</span></div><a class="cta-link" href="recuperacao-de-tubulacao-sem-quebra.html">Abrir página do serviço →</a></article></div></div></section>
+<footer class="footer"><div class="container footer-top"><div><div class="brand"><div class="logo-mark">GN</div><div><strong>Gás Network Engenharia</strong><span style="color:rgba(236,243,255,.72)">Desenvolvendo Soluções</span></div></div><p style="margin-top:18px; max-width:48ch;">Soluções em engenharia de gás para instalações, laudos, ART, testes, regularização, manutenção, recuperação sem quebra e atendimento técnico residencial, comercial e industrial.</p><p class="small" style="color:rgba(236,243,255,.72)">Gás Network Serviços e Instalações Ltda</p></div><div><div class="kicker">Serviços em destaque</div><div style="margin-top:14px; line-height:1.9"><a href="aplicacao-de-resina-em-tubulacao-de-gas.html">Aplicação de resina em tubulação de gás (sem quebra)</a><br/><a href="teste-de-estanqueidade.html">Teste de estanqueidade (individual e coletivo)</a><br/><a href="laudo-tecnico-de-gas.html">Emissão de laudo técnico de gás</a><br/><a href="emissao-de-art.html">Emissão de ART (Anotação de Responsabilidade Técnica)</a><br/><a href="reparo-em-tubulacao-de-gas.html">Reparo em tubulação de gás</a><br/></div></div><div><div class="kicker">Contato</div><div style="margin-top:14px; line-height:1.9"><a href="tel:+5511985424462">(11) 98542-4462</a><br/><a href="mailto:contato@gasnetwork.com.br">contato@gasnetwork.com.br</a><br/>Rua Ascânio, 263, Chácara Mafalda, São Paulo – SP, CEP 03373-080</div></div><div><div class="kicker">Atuação</div><p style="margin-top:14px;">São Paulo capital, Grande São Paulo, interior e litoral.</p><a class="btn btn-success" href="https://wa.me/5511985424462?text=Olá,%20gostaria%20de%20falar%20com%20um%20especialista%20da%20Gás%20Network." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div><div class="container footer-bottom">© 2026 Gás Network Engenharia. Todos os direitos reservados. Estrutura pronta para GitHub Pages e personalização com domínio próprio.</div></footer><div class="floating-whatsapp"><a href="https://wa.me/5511985424462?text=Olá,%20quero%20solicitar%20um%20orçamento." target="_blank" rel="noopener">WhatsApp • Orçamento rápido</a></div><script src="js-app.js"></script></body></html>
